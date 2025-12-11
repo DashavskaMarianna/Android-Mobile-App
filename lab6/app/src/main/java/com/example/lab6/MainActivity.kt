@@ -1,0 +1,22 @@
+package com.example.lab6
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import com.example.lab6.ui.theme.Lab6Theme
+
+class MainActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        setContent {
+            Lab6Theme {
+                Surface(color = MaterialTheme.colorScheme.background) {
+                    WeatherScreen(apiKey = "2a495189ab97452f9f861c0835c8738f")
+                }
+            }
+        }
+    }
+}
